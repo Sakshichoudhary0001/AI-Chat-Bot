@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local environment and databases
+.env
+*.db
+*.sqlite
+*.sqlite3
+
+# Node/Vite
+node_modules/
+dist/
+
+# Logs and local tool state
+*.log
+.agents/
+.codex/
